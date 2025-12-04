@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Planner (JSON)</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1>Planner</h1>
+      <div id="userarea"></div>
+    </header>
+
+    <main>
+      <section id="auth">
+        <div class="card">
+          <h2>Login</h2>
+          <input id="login-username" placeholder="Gebruikersnaam">
+          <input id="login-password" type="password" placeholder="Wachtwoord">
+          <button id="btn-login" class="glossy">Log in</button>
+          <hr>
+          <h3>Of register</h3>
+          <input id="reg-username" placeholder="Gebruikersnaam">
+          <input id="reg-display" placeholder="Weergavenaam">
+          <input id="reg-password" type="password" placeholder="Wachtwoord">
+          <button id="btn-register" class="glossy">Registreer</button>
+        </div>
+      </section>
+
+      <section id="main-app" style="display:none">
+        <div id="view-projects" class="card" style="display:none">
+          <h2>Projecten</h2>
+          <ul id="project-list"></ul>
+          <hr>
+          <input id="new-project-name" placeholder="Nieuw project naam">
+          <input id="new-project-desc" placeholder="Beschrijving">
+          <select id="new-project-members" multiple></select>
+          <button id="btn-new-project" class="glossy">Maak project</button>
+        </div>
+
+        <div id="view-project-detail" class="card" style="display:none">
+          <button id="btn-back-projects" class="small">Terug naar projecten</button>
+          <h2 id="project-title">Project</h2>
+          <div id="project-details"></div>
+          <hr>
+          <h3>Taken</h3>
+          <ul id="task-list"></ul>
+          <h4>Nieuwe taak</h4>
+          <input id="new-task-title" placeholder="Taak titel">
+          <input id="new-task-desc" placeholder="Omschrijving">
+          <select id="new-task-assignee"></select>
+          <button id="btn-new-task" class="glossy">Voeg taak toe</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/js/app.js"></script>
+</body>
+</html>
